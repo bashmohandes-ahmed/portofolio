@@ -1,18 +1,27 @@
 // ===== Navigation Toggle =====
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hamburger = document.getElementById('hamburger');
 const navMenu = document.getElementById('nav-menu');
 const navLinks = document.querySelectorAll('.nav-link');
 
+const setMenuOpen = (open) => {
+    hamburger.classList.toggle('active', open);
+    navMenu.classList.toggle('active', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+};
+
 hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navMenu.classList.toggle('active');
+    setMenuOpen(!navMenu.classList.contains('active'));
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setMenuOpen(false);
 });
 
 // Close mobile menu when clicking on a link
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
+        setMenuOpen(false);
     });
 });
 
@@ -43,7 +52,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             
             window.scrollTo({
                 top: offsetTop,
-                behavior: 'smooth'
+                behavior: prefersReducedMotion ? 'auto' : 'smooth'
             });
         }
     });
@@ -139,7 +148,7 @@ cards.forEach(card => {
 
 // ===== Typing Animation for Hero Title =====
 const nameElement = document.querySelector('.name');
-if (nameElement) {
+if (nameElement && !prefersReducedMotion) {
     const text = nameElement.textContent;
     nameElement.textContent = '';
     nameElement.style.opacity = '1';
@@ -171,12 +180,7 @@ const animateCounter = (element, target, duration = 2000) => {
     }, 16);
 };
 
-const formatNumber = (num) => {
-    if (num >= 1000) {
-        return (num / 1000).toFixed(1) + 'k+';
-    }
-    return num.toString();
-};
+const formatNumber = (num) => num.toLocaleString('en-US') + (num >= 1000 ? '+' : '');
 
 const achievementNumbers = document.querySelectorAll('.achievement-number');
 const achievementObserver = new IntersectionObserver((entries) => {
@@ -202,6 +206,7 @@ achievementNumbers.forEach(num => {
 
 // ===== Parallax Effect for Hero Section =====
 window.addEventListener('scroll', () => {
+    if (prefersReducedMotion) return;
     const scrolled = window.pageYOffset;
     const hero = document.querySelector('.hero');
     const shapes = document.querySelectorAll('.shape');

@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ahmed Farag - Portfolio</title>
+    <meta name="description" content="Portfolio of Ahmed Farag, Software Engineer and Backend Developer: experience, projects, skills, and contact.">
+    <meta property="og:title" content="Ahmed Farag - Portfolio">
+    <meta property="og:description" content="Software Engineer & Backend Developer — experience, projects, skills, and contact.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bashmohandes-ahmedgithubio.vercel.app">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,14 +30,15 @@
                 <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
                 <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger" id="hamburger">
+            <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
@@ -50,10 +56,10 @@
                     <a href="#projects" class="btn btn-secondary">View Projects</a>
                 </div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/ahmed-f-208266329/" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/ahmed-f-208266329/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                     </a>
-                    <a href="https://github.com/bashmohandes-ahmed" target="_blank" class="social-link" aria-label="GitHub">
+                    <a href="https://github.com/bashmohandes-ahmed" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
                     <a href="mailto:ahmed.u.farag@gmail.com" class="social-link" aria-label="Email">
@@ -399,14 +405,14 @@
                             <i class="fab fa-linkedin"></i>
                         </div>
                         <h3>LinkedIn</h3>
-                        <a href="https://www.linkedin.com/in/ahmed-f-208266329/" target="_blank">Connect with me</a>
+                        <a href="https://www.linkedin.com/in/ahmed-f-208266329/" target="_blank" rel="noopener noreferrer">Connect with me</a>
                     </div>
                     <div class="contact-card">
                         <div class="contact-icon">
                             <i class="fab fa-github"></i>
                         </div>
                         <h3>GitHub</h3>
-                        <a href="https://github.com/bashmohandes-ahmed" target="_blank">View my work</a>
+                        <a href="https://github.com/bashmohandes-ahmed" target="_blank" rel="noopener noreferrer">View my work</a>
                     </div>
                 </div>
             </div>
@@ -429,6 +435,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
