@@ -13,9 +13,9 @@ Live portfolio: https://bashmohandes-ahmedgithubio.vercel.app
 | `style.css` | Layout, responsive navigation, cards/timeline, focus and reduced-motion styles |
 | `app.js` | Mobile menu, smooth scrolling, scroll animations, active-nav highlighting, typing/counter effects (all disabled or reduced under `prefers-reduced-motion`) |
 
-External assets are loaded from CDNs (Google Fonts Inter, Font Awesome), so
-the page needs an internet connection for fonts/icons; the content itself is
-static and works offline.
+Fully standalone: no CDN assets — system font stack and inline symbol icons,
+dark warm palette (deep brown + amber/terracotta, no blue/white backgrounds).
+Works offline by opening `index.html` directly.
 
 ## Run
 

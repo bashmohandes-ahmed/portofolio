@@ -274,8 +274,8 @@ const createScrollToTop = () => {
         right: 30px;
         width: 50px;
         height: 50px;
-        background: linear-gradient(135deg, #6366f1, #8b5cf6);
-        color: white;
+        background: linear-gradient(135deg, #e08a2e, #c2410c);
+        color: #f7ecd7;
         border: none;
         border-radius: 50%;
         cursor: pointer;
@@ -329,7 +329,7 @@ style.textContent = `
     .ripple {
         position: absolute;
         border-radius: 50%;
-        background: rgba(255, 255, 255, 0.6);
+        background: rgba(43, 28, 14, 0.88);
         transform: scale(0);
         animation: ripple-animation 0.6s ease-out;
         pointer-events: none;
@@ -397,5 +397,5 @@ projectCards.forEach(card => {
 });
 
 // ===== Console Welcome Message =====
-console.log('%c👋 Welcome to Ahmed Farag\'s Portfolio!', 'font-size: 20px; font-weight: bold; color: #6366f1;');
-console.log('%cLooking for a Software Engineer Intern? Let\'s connect!', 'font-size: 14px; color: #6b7280;');
+console.log('%c👋 Welcome to Ahmed Farag\'s Portfolio!', 'font-size: 20px; font-weight: bold; color: #e08a2e;');
+console.log('%cLooking for a Software Engineer Intern? Let\'s connect!', 'font-size: 14px; color: #cdb693;');
